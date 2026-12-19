@@ -17,9 +17,11 @@ Trabalho do processo ao sistema no ar: entendo como a operação funciona, desen
 - **Automações entre plataformas:** CRM, ERP financeiro, assinatura eletrônica, marketplaces, Google Workspace (Chat e Agenda) e WhatsApp.
 - **Painéis com dados ao vivo:** o que antes estava espalhado em várias telas, num lugar só.
 - **IA dentro do fluxo:** leitura de documentos, preenchimento e conferência com modelos de linguagem.
-- **Ferramentas para trabalhar com agentes de IA**, como o Agent Map, logo abaixo.
+- **Agentes de IA no trabalho do time:** um agente que resolve tickets, um servidor MCP que liga o Claude ao sistema interno e ferramentas para acompanhar os agentes.
 
 ## Projetos
+
+Todos em uso. Cada repositório é uma vitrine, com demonstração, diagrama e as decisões do projeto; o código é fechado.
 
 ### [Agent Map](https://github.com/maycongomess/agent-map)
 
@@ -27,15 +29,58 @@ Mapa ao vivo de todas as sessões do Claude Code abertas no computador, em todos
 
 [![Agent Map: uma sessão pede autorização e é autorizada pelo mapa](https://github.com/maycongomess/agent-map/raw/main/docs/demo.gif)](https://github.com/maycongomess/agent-map)
 
-Node.js sem dependências · lê os registros locais do Claude Code · gancho de autorização · lembrete do Windows
+Node.js sem dependências · registros locais do Claude Code · gancho de autorização · lembrete do Windows
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Agente de tickets](https://github.com/maycongomess/agente-de-tickets)
+
+Um agente no Claude Code que resolve os tickets do time de desenvolvimento: investiga, corrige, testa e só fecha depois de conferir em produção.
+
+[![Central de Tickets: a caixa ao vivo e o agente resolvendo um ticket](https://github.com/maycongomess/agente-de-tickets/raw/main/docs/tela.png)](https://github.com/maycongomess/agente-de-tickets)
+
+Claude Code · MCP · Python com Textual
+
+</td>
+<td width="50%" valign="top">
+
+### [MCP do sistema interno](https://github.com/maycongomess/mcp-sistema-interno)
+
+O Claude consulta e preenche o sistema da empresa numa conversa, com o login e as permissões de quem está usando.
+
+[![O Claude responde com os mesmos números da tela do sistema](https://github.com/maycongomess/mcp-sistema-interno/raw/main/docs/tela.png)](https://github.com/maycongomess/mcp-sistema-interno)
+
+Laravel · MCP · OAuth 2.1
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Google Chat e Agenda no sistema](https://github.com/maycongomess/chat-e-agenda)
+
+O time conversa, marca reuniões e acompanha a agenda sem sair do sistema, cada um com a própria conta Google.
+
+[![O grupo de um cliente com um convite do Google Agenda criado pela conversa](https://github.com/maycongomess/chat-e-agenda/raw/main/docs/tela.png)](https://github.com/maycongomess/chat-e-agenda)
+
+Node.js · Google Chat e Calendar API · OAuth 2.0
+
+</td>
+<td width="50%" valign="top">
 
 ### [Autenticador da equipe](https://github.com/maycongomess/autenticador-da-equipe)
 
-Os códigos de duas etapas das contas compartilhadas, para o time inteiro, sem passar o celular. A chave fica cifrada e nunca volta para a tela, e cada código mostrado fica registrado.
+Os códigos de duas etapas das contas compartilhadas, para o time inteiro, sem passar o celular. A chave fica cifrada e nunca volta para a tela.
 
 [![Autenticador da equipe: o código da hora de cada conta, com o tempo que falta para trocar](https://github.com/maycongomess/autenticador-da-equipe/raw/main/docs/tela.png)](https://github.com/maycongomess/autenticador-da-equipe)
 
-Em uso numa operação real · vitrine, código fechado
+Node.js · AES-256-GCM · TOTP
+
+</td>
+</tr>
+</table>
 
 ## Ferramentas
 
