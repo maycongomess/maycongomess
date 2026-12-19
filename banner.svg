@@ -1,21 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
   <title id="t">Sistemas e automações com IA</title>
-  <desc id="d">Desenho a solução, a lógica e as integrações por API, e construo com o Claude Code.</desc>
+  <desc id="d">Desenho a solução, a lógica e as integrações por API, e construo com o Claude Code: o Clawd, o personagem do Claude Code, trabalhando no notebook.</desc>
   <defs>
     <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.1" fill="#1e2a3d"/>
     </pattern>
-    <radialGradient id="luz" cx="78%" cy="50%" r="55%">
+    <radialGradient id="luz" cx="80%" cy="50%" r="55%">
       <stop offset="0" stop-color="#16325c" stop-opacity=".55"/>
       <stop offset="1" stop-color="#0b1220" stop-opacity="0"/>
     </radialGradient>
     <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3"/>
     </filter>
-    <path id="f1" d="M 836 180 C 880 180, 870 92, 914 92"/>
-    <path id="f2" d="M 836 180 C 880 180, 870 268, 914 268"/>
-    <path id="f3" d="M 1074 92 C 1110 92, 1100 180, 1136 180"/>
-    <path id="f4" d="M 1074 268 C 1110 268, 1100 180, 1136 180"/>
+    <filter id="aura" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <path id="f1" d="M 816 180 C 850 180, 824 92, 858 92"/>
+    <path id="f2" d="M 816 180 C 850 180, 824 268, 858 268"/>
+    <path id="f3" d="M 992 92 C 1026 92, 1018 190, 1052 190"/>
+    <path id="f4" d="M 992 268 C 1026 268, 1018 190, 1052 190"/>
   </defs>
 
   <rect width="1280" height="360" rx="18" fill="#0b1220"/>
@@ -24,8 +27,8 @@
 
   <!-- texto -->
   <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-    <text x="64" y="150" fill="#ffffff" font-size="54" font-weight="700">Sistemas e automações</text>
-    <text x="64" y="214" fill="#ffffff" font-size="54" font-weight="700">com <tspan fill="#f5b544">IA</tspan></text>
+    <text x="64" y="150" fill="#ffffff" font-size="52" font-weight="700">Sistemas e automações</text>
+    <text x="64" y="214" fill="#ffffff" font-size="52" font-weight="700">com <tspan fill="#f5b544">IA</tspan></text>
     <text x="66" y="266" fill="#9fb0c8" font-size="22">Desenho a solução, a lógica e as integrações por API,</text>
     <text x="66" y="296" fill="#9fb0c8" font-size="22">e construo com o Claude Code.</text>
   </g>
@@ -59,31 +62,112 @@
   <!-- nós -->
   <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
     <!-- o processo -->
-    <rect x="676" y="146" width="160" height="68" rx="12" fill="#111b2e" stroke="#2b3a55" stroke-width="1.5"/>
-    <circle cx="694" cy="166" r="4" fill="#94a3b8"/>
-    <text x="704" y="171" fill="#94a3b8" font-size="13">entendo</text>
-    <text x="692" y="199" fill="#e5edf7" font-size="19" font-weight="600">o processo</text>
+    <rect x="682" y="146" width="134" height="68" rx="12" fill="#111b2e" stroke="#2b3a55" stroke-width="1.5"/>
+    <circle cx="700" cy="166" r="4" fill="#94a3b8"/>
+    <text x="710" y="171" fill="#94a3b8" font-size="13">entendo</text>
+    <text x="698" y="199" fill="#e5edf7" font-size="19" font-weight="600">o processo</text>
 
     <!-- a lógica -->
-    <rect x="914" y="58" width="160" height="68" rx="12" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".7" stroke-width="1.5"/>
-    <circle cx="932" cy="78" r="4" fill="#3b82f6"/>
-    <text x="942" y="83" fill="#93c5fd" font-size="13">desenho</text>
-    <text x="930" y="111" fill="#e5edf7" font-size="19" font-weight="600">a lógica</text>
+    <rect x="858" y="58" width="134" height="68" rx="12" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="876" cy="78" r="4" fill="#3b82f6"/>
+    <text x="886" y="83" fill="#93c5fd" font-size="13">desenho</text>
+    <text x="874" y="111" fill="#e5edf7" font-size="19" font-weight="600">a lógica</text>
 
     <!-- as APIs -->
-    <rect x="914" y="234" width="160" height="68" rx="12" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".7" stroke-width="1.5"/>
-    <circle cx="932" cy="254" r="4" fill="#3b82f6"/>
-    <text x="942" y="259" fill="#93c5fd" font-size="13">conecto</text>
-    <text x="930" y="287" fill="#e5edf7" font-size="19" font-weight="600">as APIs</text>
+    <rect x="858" y="234" width="134" height="68" rx="12" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="876" cy="254" r="4" fill="#3b82f6"/>
+    <text x="886" y="259" fill="#93c5fd" font-size="13">conecto</text>
+    <text x="874" y="287" fill="#e5edf7" font-size="19" font-weight="600">as APIs</text>
+  </g>
 
-    <!-- Claude Code -->
-    <circle cx="1188" cy="180" r="62" fill="none" stroke="#f5b544" stroke-width="2" stroke-opacity=".6">
-      <animate attributeName="r" values="56;66;56" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="stroke-opacity" values=".55;.05;.55" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <rect x="1136" y="140" width="112" height="80" rx="14" fill="#1f1a0e" stroke="#f5b544" stroke-width="1.8"/>
-    <text x="1192" y="168" fill="#fcd34d" font-size="13" text-anchor="middle">construo com</text>
-    <text x="1192" y="194" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Claude</text>
-    <text x="1192" y="213" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Code</text>
+  <!-- Claude Code: o Clawd no notebook -->
+  <ellipse cx="1150" cy="186" rx="104" ry="70" fill="#d97757" filter="url(#aura)" opacity=".12">
+    <animate attributeName="opacity" values=".08;.2;.08" dur="2.4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- status, como no terminal: ✻ Construindo… -->
+  <g transform="translate(1058 112)">
+    <g stroke="#d97757" stroke-width="2.4" stroke-linecap="round">
+      <line x1="-7" y1="0" x2="7" y2="0"/>
+      <line x1="0" y1="-7" x2="0" y2="7"/>
+      <line x1="-5" y1="-5" x2="5" y2="5"/>
+      <line x1="-5" y1="5" x2="5" y2="-5"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;90;180;270;360" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/>
+    </g>
+    <text x="14" y="5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d97757">Construindo…
+      <animate attributeName="fill" values="#d97757;#f4b49a;#d97757" dur="1.6s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <g shape-rendering="crispEdges">
+    <!-- chão e mesa -->
+    <rect x="1040" y="220" width="222" height="2" fill="#1e2a3d"/>
+    <rect x="1140" y="206" width="118" height="6" fill="#2b3a55"/>
+    <rect x="1146" y="212" width="6" height="8" fill="#2b3a55"/>
+    <rect x="1246" y="212" width="6" height="8" fill="#2b3a55"/>
+
+    <!-- notebook -->
+    <rect x="1160" y="128" width="84" height="70" fill="#3a465c"/>
+    <rect x="1165" y="133" width="74" height="60" fill="#0a101c"/>
+    <rect x="1144" y="198" width="106" height="8" fill="#56637a"/>
+    <rect x="1144" y="198" width="106" height="2" fill="#7c8aa3"/>
+    <rect x="1156" y="202" width="8" height="2" fill="#93a1b8">
+      <animate attributeName="fill" values="#93a1b8;#fcd34d;#93a1b8" dur=".7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1170" y="202" width="8" height="2" fill="#93a1b8">
+      <animate attributeName="fill" values="#93a1b8;#93a1b8;#fcd34d" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1184" y="202" width="20" height="2" fill="#93a1b8"/>
+
+    <!-- o código aparecendo na tela -->
+    <rect x="1171" y="140" width="0" height="4" fill="#d97757">
+      <animate attributeName="width" values="0;0;10;10;0" keyTimes="0;.02;.06;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1185" y="140" width="0" height="4" fill="#e5edf7" opacity=".75">
+      <animate attributeName="width" values="0;0;40;40;0" keyTimes="0;.06;.2;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1177" y="150" width="0" height="4" fill="#93c5fd">
+      <animate attributeName="width" values="0;0;30;30;0" keyTimes="0;.2;.32;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1177" y="160" width="0" height="4" fill="#fcd34d">
+      <animate attributeName="width" values="0;0;48;48;0" keyTimes="0;.32;.48;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1177" y="170" width="0" height="4" fill="#e5edf7" opacity=".55">
+      <animate attributeName="width" values="0;0;24;24;0" keyTimes="0;.48;.58;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1171" y="180" width="0" height="4" fill="#86efac">
+      <animate attributeName="width" values="0;0;56;56;0" keyTimes="0;.62;.8;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1171" y="179" width="4" height="6" fill="#e5edf7">
+      <animate attributeName="opacity" values="1;0" dur=".8s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="x" values="1171;1171;1229;1229;1171" keyTimes="0;.62;.8;.94;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Clawd: o mesmo desenho do Claude Code no terminal (pixel 6 x 12) -->
+    <rect x="1070" y="208" width="6" height="12" fill="#d97757"/>
+    <rect x="1082" y="208" width="6" height="12" fill="#d97757"/>
+    <rect x="1112" y="208" width="6" height="12" fill="#d97757"/>
+    <rect x="1124" y="208" width="6" height="12" fill="#d97757"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="1.4s" repeatCount="indefinite"/>
+      <rect x="1064" y="160" width="72" height="50" fill="#d97757"/>
+      <rect x="1052" y="184" width="12" height="12" fill="#d97757"/>
+      <rect x="1136" y="184" width="12" height="12" fill="#d97757">
+        <animate attributeName="y" values="184;189;184;187;184" dur=".6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1076" y="172" width="6" height="12" fill="#0b1220">
+        <animate attributeName="height" values="12;12;1;12;12" keyTimes="0;.9;.93;.96;1" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="172;172;178;172;172" keyTimes="0;.9;.93;.96;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1118" y="172" width="6" height="12" fill="#0b1220">
+        <animate attributeName="height" values="12;12;1;12;12" keyTimes="0;.9;.93;.96;1" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="172;172;178;172;172" keyTimes="0;.9;.93;.96;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="1150" y="250" fill="#fcd34d" font-size="13">construo com</text>
+    <text x="1150" y="274" fill="#ffffff" font-size="19" font-weight="700">Claude Code</text>
   </g>
 </svg>
