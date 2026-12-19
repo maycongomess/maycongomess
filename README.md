@@ -1,7 +1,5 @@
 <img src="banner.svg" alt="Sistemas e automações com IA: entendo o processo, desenho a lógica, conecto as APIs e construo com o Claude Code" width="100%">
 
-Construo sistemas e automações com IA. Desenho a solução, a lógica e as integrações por API, e construo com o Claude Code.
-
 Trabalho do processo ao sistema no ar: entendo como a operação funciona, desenho o que precisa existir, ligo as plataformas que ela já usa e entrego rodando no servidor, com teste antes de publicar.
 
 ## Como eu trabalho
