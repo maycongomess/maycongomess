@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Sistemas e automações com IA</title>
+  <desc id="d">Desenho a solução, a lógica e as integrações por API, e construo com o Claude Code.</desc>
+  <defs>
+    <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1e2a3d"/>
+    </pattern>
+    <radialGradient id="luz" cx="78%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#16325c" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0b1220" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <path id="f1" d="M 836 180 C 880 180, 870 92, 914 92"/>
+    <path id="f2" d="M 836 180 C 880 180, 870 268, 914 268"/>
+    <path id="f3" d="M 1074 92 C 1110 92, 1100 180, 1136 180"/>
+    <path id="f4" d="M 1074 268 C 1110 268, 1100 180, 1136 180"/>
+  </defs>
+
+  <rect width="1280" height="360" rx="18" fill="#0b1220"/>
+  <rect width="1280" height="360" rx="18" fill="url(#pontos)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#luz)"/>
+
+  <!-- texto -->
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="150" fill="#ffffff" font-size="54" font-weight="700">Sistemas e automações</text>
+    <text x="64" y="214" fill="#ffffff" font-size="54" font-weight="700">com <tspan fill="#f5b544">IA</tspan></text>
+    <text x="66" y="266" fill="#9fb0c8" font-size="22">Desenho a solução, a lógica e as integrações por API,</text>
+    <text x="66" y="296" fill="#9fb0c8" font-size="22">e construo com o Claude Code.</text>
+  </g>
+
+  <!-- fios -->
+  <g fill="none" stroke-width="2.4" stroke-linecap="round">
+    <use href="#f1" stroke="#3b82f6" stroke-opacity=".75"/>
+    <use href="#f2" stroke="#3b82f6" stroke-opacity=".75"/>
+    <use href="#f3" stroke="#f5b544" stroke-opacity=".85"/>
+    <use href="#f4" stroke="#f5b544" stroke-opacity=".85"/>
+  </g>
+  <g fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 10">
+    <use href="#f1" stroke="#93c5fd"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.2s" repeatCount="indefinite"/></use>
+    <use href="#f2" stroke="#93c5fd"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.2s" repeatCount="indefinite"/></use>
+  </g>
+
+  <!-- faíscas -->
+  <g filter="url(#brilho)">
+    <circle r="5" fill="#93c5fd"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle>
+    <circle r="5" fill="#93c5fd"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#f2"/></animateMotion></circle>
+    <circle r="5" fill="#fcd34d"><animateMotion dur="1.6s" begin=".4s" repeatCount="indefinite"><mpath href="#f3"/></animateMotion></circle>
+    <circle r="5" fill="#fcd34d"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite"><mpath href="#f4"/></animateMotion></circle>
+  </g>
+  <g>
+    <circle r="2.6" fill="#ffffff"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle>
+    <circle r="2.6" fill="#ffffff"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#f2"/></animateMotion></circle>
+    <circle r="2.6" fill="#ffffff"><animateMotion dur="1.6s" begin=".4s" repeatCount="indefinite"><mpath href="#f3"/></animateMotion></circle>
+    <circle r="2.6" fill="#ffffff"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite"><mpath href="#f4"/></animateMotion></circle>
+  </g>
+
+  <!-- nós -->
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <!-- o processo -->
+    <rect x="676" y="146" width="160" height="68" rx="12" fill="#111b2e" stroke="#2b3a55" stroke-width="1.5"/>
+    <circle cx="694" cy="166" r="4" fill="#94a3b8"/>
+    <text x="704" y="171" fill="#94a3b8" font-size="13">entendo</text>
+    <text x="692" y="199" fill="#e5edf7" font-size="19" font-weight="600">o processo</text>
+
+    <!-- a lógica -->
+    <rect x="914" y="58" width="160" height="68" rx="12" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="932" cy="78" r="4" fill="#3b82f6"/>
+    <text x="942" y="83" fill="#93c5fd" font-size="13">desenho</text>
+    <text x="930" y="111" fill="#e5edf7" font-size="19" font-weight="600">a lógica</text>
+
+    <!-- as APIs -->
+    <rect x="914" y="234" width="160" height="68" rx="12" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="932" cy="254" r="4" fill="#3b82f6"/>
+    <text x="942" y="259" fill="#93c5fd" font-size="13">conecto</text>
+    <text x="930" y="287" fill="#e5edf7" font-size="19" font-weight="600">as APIs</text>
+
+    <!-- Claude Code -->
+    <circle cx="1188" cy="180" r="62" fill="none" stroke="#f5b544" stroke-width="2" stroke-opacity=".6">
+      <animate attributeName="r" values="56;66;56" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".55;.05;.55" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="1136" y="140" width="112" height="80" rx="14" fill="#1f1a0e" stroke="#f5b544" stroke-width="1.8"/>
+    <text x="1192" y="168" fill="#fcd34d" font-size="13" text-anchor="middle">construo com</text>
+    <text x="1192" y="194" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Claude</text>
+    <text x="1192" y="213" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Code</text>
+  </g>
+</svg>
