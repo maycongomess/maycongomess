@@ -29,6 +29,14 @@ Mapa ao vivo de todas as sessões do Claude Code abertas no computador, em todos
 
 Node.js sem dependências · lê os registros locais do Claude Code · gancho de autorização · lembrete do Windows
 
+### [Autenticador da equipe](https://github.com/maycongomess/autenticador-da-equipe)
+
+Os códigos de duas etapas das contas compartilhadas, para o time inteiro, sem passar o celular. A chave fica cifrada e nunca volta para a tela, e cada código mostrado fica registrado.
+
+[![Autenticador da equipe: o código da hora de cada conta, com o tempo que falta para trocar](https://github.com/maycongomess/autenticador-da-equipe/raw/main/docs/tela.png)](https://github.com/maycongomess/autenticador-da-equipe)
+
+Em uso numa operação real · vitrine, código fechado
+
 ## Ferramentas
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-d97757?style=flat-square&logo=claude&logoColor=white)
