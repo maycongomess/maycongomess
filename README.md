@@ -65,9 +65,9 @@ Laravel · MCP · OAuth 2.1
 
 ### [Google Chat e Agenda no sistema](https://github.com/maycongomess/chat-e-agenda)
 
-O time conversa, marca reuniões e acompanha a agenda sem sair do sistema, cada um com a própria conta Google.
+Da mensagem ao painel do cliente e à reunião marcada, sem sair do sistema, cada um com a própria conta Google.
 
-[![O grupo de um cliente com um convite do Google Agenda criado pela conversa](https://github.com/maycongomess/chat-e-agenda/raw/main/docs/tela.png)](https://github.com/maycongomess/chat-e-agenda)
+[![Meu dia: mensagens sem resposta, tarefas e a agenda de hoje na mesma tela](https://github.com/maycongomess/chat-e-agenda/raw/main/docs/tela.png)](https://github.com/maycongomess/chat-e-agenda)
 
 Node.js · Google Chat e Calendar API · OAuth 2.0
 
