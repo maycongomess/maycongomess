@@ -2,6 +2,10 @@
 
 Trabalho do processo ao sistema no ar: entendo como a operação funciona, desenho o que precisa existir, ligo as plataformas que ela já usa e entrego rodando no servidor, com teste antes de publicar.
 
+Vim do e-commerce. Desde 2022 trabalhei com anúncios, estoque e Amazon Ads, e montei uma operação do zero. Hoje construo sistemas para quem cuida de várias contas de marketplace ao mesmo tempo, e começo sempre pela rotina de quem vai usar, porque já estive desse lado.
+
+[![LinkedIn: Maycon Gomes](https://img.shields.io/badge/LinkedIn-Maycon%20Gomes-0a66c2?style=flat-square)](https://www.linkedin.com/in/maycon-gomes-1912272a2)
+
 ## Como eu trabalho
 
 | Etapa | O que eu faço |
